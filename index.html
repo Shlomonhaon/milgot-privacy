@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>מדיניות פרטיות — כספת מלגות חכמה</title>
+<meta name="description" content="מדיניות הפרטיות של תוסף הדפדפן 'כספת מלגות חכמה'. כל הנתונים מקומיים בלבד — אין שרת, אין מעקב, שום מידע לא יוצא מהמכשיר.">
+<style>
+  :root{
+    --navy:#0f1f47; --navy-2:#16244d; --blue:#2b7fff; --teal:#25c2b0;
+    --bg:#eef2fb; --card:#fff; --line:#e3e9f5; --ink:#18213f; --muted:#6b7591;
+    --grad:linear-gradient(135deg,#16244d 0%,#2b7fff 100%);
+  }
+  *{box-sizing:border-box}
+  body{direction:rtl;font-family:"Segoe UI","Assistant",Arial,sans-serif;
+    background:var(--bg);color:var(--ink);margin:0;padding:0 0 50px;line-height:1.65}
+  header{background:var(--grad);color:#fff;padding:40px 24px 48px;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;inset-block-start:-50px;inset-inline-end:-40px;
+    width:260px;height:260px;background:radial-gradient(circle,rgba(47,214,195,.35),transparent 70%);pointer-events:none}
+  header .in{max-width:760px;margin:0 auto;position:relative}
+  .logo{font-size:40px;margin-bottom:6px}
+  h1{margin:0 0 8px;font-size:28px;font-weight:800;letter-spacing:-.3px}
+  .meta{opacity:.9;font-size:13px}
+  .wrap{max-width:760px;margin:-22px auto 0;padding:0 20px;position:relative}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 4px 20px rgba(15,31,71,.08);padding:24px 26px;margin-bottom:18px}
+  .lead{background:#f0fbf9;border:1px solid #b9ece4;border-radius:12px;padding:16px 18px;font-size:15px}
+  h2{font-size:18px;font-weight:700;margin:0 0 12px;display:flex;align-items:center;gap:9px}
+  h2::before{content:"";width:4px;height:18px;border-radius:3px;
+    background:linear-gradient(135deg,var(--blue),var(--teal))}
+  ul{margin:0;padding-inline-start:22px}
+  li{margin-bottom:7px}
+  p{margin:0 0 10px}
+  table{width:100%;border-collapse:collapse;margin-top:6px;font-size:14px}
+  th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f7f9ff;font-weight:700;color:var(--navy-2)}
+  code{background:#eef2fb;padding:1px 6px;border-radius:6px;font-size:.9em;direction:ltr;display:inline-block}
+  b{color:var(--navy-2)}
+  .foot{max-width:760px;margin:24px auto 0;padding:0 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9}
+  .foot a{color:var(--blue);text-decoration:none;font-weight:600}
+  .foot a:hover{text-decoration:underline}
+  .disc{font-size:12.5px;color:var(--muted);font-style:italic;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+</style>
+</head>
+<body>
+  <header><div class="in">
+    <div class="logo">🎓</div>
+    <h1>מדיניות פרטיות</h1>
+    <div class="meta">כספת מלגות חכמה · גרסה 0.2.0 · עודכן יוני 2026</div>
+  </div></header>
+
+  <div class="wrap">
+    <div class="card">
+      <p class="lead">תוסף <b>"כספת מלגות חכמה"</b> <b>אינו אוסף, אינו משדר ואינו משתף שום מידע</b>. כל הנתונים נשמרים <b>מקומית בלבד</b> במחשב שלך. אין שרת, אין אנליטיקה, אין מעקב.</p>
+    </div>
+
+    <div class="card">
+      <h2>איזה מידע נשמר ואיפה</h2>
+      <p>התוסף שומר, <b>רק על המכשיר שלך</b> (דרך <code>chrome.storage.local</code>):</p>
+      <ul>
+        <li><b>פרטים שמילאת בטפסים</b> — שם, תעודת זהות, טלפון, אימייל, פרטי לימודים וכו', לפי הכותרת של כל שדה.</li>
+        <li><b>מסמכים שהעלית</b> — קבצים שצירפת לטפסי מלגה, מתויגים לפי סוג.</li>
+        <li><b>נתונים חוזרים</b> — פרטי אחים/ילדים שמילאת.</li>
+        <li><b>העדפות</b> — האם התוסף מופעל.</li>
+      </ul>
+      <p style="margin-top:10px">המידע הזה <b>לעולם לא יוצא מהמחשב שלך</b>. הוא לא נשלח לשום שרת, לא למפתח ולא לצד שלישי.</p>
+    </div>
+
+    <div class="card">
+      <h2>מה התוסף עושה</h2>
+      <ul>
+        <li><b>קורא שדות בטפסים</b> באתרים שאתה מבקר בהם, כדי לזהות כותרות שדות ולהציע מילוי.</li>
+        <li><b>כותב ערכים לטפסים</b> כשאתה לוחץ "מלא".</li>
+        <li><b>שומר מקומית</b> את מה שמילאת, כדי להציע אותו בטופס הבא.</li>
+      </ul>
+      <p style="margin-top:10px">התוסף <b>אינו</b> קורא תוכן עמודים מעבר לשדות הטופס, אינו מצלם, ואינו מתעד את הגלישה שלך.</p>
+    </div>
+
+    <div class="card">
+      <h2>הרשאות והסבר</h2>
+      <table>
+        <tr><th>הרשאה</th><th>למה היא נחוצה</th></tr>
+        <tr><td><code>storage</code>, <code>unlimitedStorage</code></td><td>לשמור את הפרטים והמסמכים שלך מקומית במכשיר.</td></tr>
+        <tr><td>גישה לכתובות אתרים (<code>&lt;all_urls&gt;</code>)</td><td>כדי לזהות ולמלא טפסי מלגה בכל אתר שתבחר. התוסף פועל רק על שדות טופס; דומה למנהל סיסמאות.</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>שליטה ומחיקה</h2>
+      <ul>
+        <li>בעמוד <b>"הזיכרון שלי"</b> אפשר לצפות, לערוך ולמחוק כל פריט וכל מסמך.</li>
+        <li>כפתור <b>"🗑 מחק את כל הזיכרון"</b> מאפס הכל.</li>
+        <li><b>הסרת התוסף</b> מוחקת אוטומטית את כל הנתונים שנשמרו.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>אבטחה</h2>
+      <ul>
+        <li>כל העיבוד מתבצע מקומית בדפדפן (Manifest V3).</li>
+        <li>אין קוד מרוחק, אין <code>eval</code>, אין בקשות רשת חיצוניות.</li>
+        <li>כל הזרקות ה-UI מסוננות מפני XSS.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>יצירת קשר</h2>
+      <p>נבנה על ידי <b>SHLOMO NAHON</b>. לשאלות, הצעות לשיפור או דיווח על תקלה:
+        <a href="mailto:milgot.autofill@gmail.com">milgot.autofill@gmail.com</a></p>
+      <p class="disc">תוסף זה הוא כלי עזר אישי. השימוש באחריות המשתמש בלבד. המילוי הסופי וההגשה של כל מלגה הם באחריות המשתמש. איננו אחראים לתוכן, לדיוק או לכל נזק שייגרם מהשימוש.</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    נבנה על ידי <b>SHLOMO NAHON</b> · © כל הזכויות שמורות ·
+    <a href="mailto:milgot.autofill@gmail.com">milgot.autofill@gmail.com</a>
+  </div>
+</body>
+</html>
