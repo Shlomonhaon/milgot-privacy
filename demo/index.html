@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>קרן עתיד — טופס בקשה למלגת הצטיינות</title>
+  <style>
+    :root {
+      --brand: #1d4ed8; --brand-d: #1e3a8a; --accent: #0ea5a4;
+      --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --bg: #f3f4f6;
+    }
+    * { box-sizing: border-box; }
+    body { direction: rtl; font-family: "Segoe UI", "Assistant", Arial, sans-serif; background: var(--bg); color: var(--ink); margin: 0; }
+    .topbar { background: linear-gradient(120deg, #1e3a8a, #1d4ed8); color: #fff; padding: 26px 0; }
+    .topbar .inner { max-width: 820px; margin: 0 auto; padding: 0 22px; display: flex; align-items: center; gap: 16px; }
+    .logo { width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,.16); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .topbar h1 { margin: 0; font-size: 23px; font-weight: 800; }
+    .topbar p { margin: 4px 0 0; opacity: .9; font-size: 14px; }
+    .steps { background: #fff; border-bottom: 1px solid var(--line); }
+    .steps .inner { max-width: 820px; margin: 0 auto; padding: 12px 22px; display: flex; gap: 22px; font-size: 13px; color: var(--muted); }
+    .steps b { color: var(--brand); }
+    main { max-width: 820px; margin: 22px auto 60px; padding: 0 22px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 18px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.04); }
+    .card > h2 { margin: 0; padding: 15px 20px; font-size: 16px; border-bottom: 1px solid var(--line); background: #fafafa; color: var(--brand-d); }
+    .card .pad { padding: 18px 20px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+    .full { grid-column: 1 / -1; }
+    label.fl { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #374151; }
+    .req { color: #dc2626; }
+    input[type=text], input[type=tel], input[type=email], input[type=number], select, textarea {
+      width: 100%; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; font-family: inherit; background: #fff; color: var(--ink);
+    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(29,78,216,.13); }
+    textarea { min-height: 80px; resize: vertical; }
+    .radios { display: flex; gap: 18px; flex-wrap: wrap; padding-top: 4px; }
+    .radios label { font-size: 14px; display: flex; align-items: center; gap: 6px; }
+    .filerow { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+    .filerow:last-child { border-bottom: none; }
+    .filerow .fname { font-weight: 600; font-size: 14px; }
+    .filerow .fhint { font-size: 12px; color: var(--muted); }
+    .filerow input[type=file] { font-size: 13px; max-width: 240px; }
+    .sib { display: grid; grid-template-columns: 1fr 160px auto; gap: 12px; align-items: end; margin-bottom: 10px; }
+    .btn-add { border: 1px dashed #93c5fd; background: #eff6ff; color: var(--brand); border-radius: 9px; padding: 9px 16px; cursor: pointer; font-size: 13px; font-weight: 600; font-family: inherit; }
+    .btn-add:hover { background: #dbeafe; }
+    .btn-del { border: none; background: #fee2e2; color: #dc2626; border-radius: 8px; padding: 9px 12px; cursor: pointer; font-size: 13px; font-weight: 700; }
+    .submitbar { display: flex; align-items: center; gap: 16px; margin-top: 8px; }
+    .btn-submit { border: none; background: linear-gradient(120deg, #1d4ed8, #0ea5a4); color: #fff; border-radius: 11px; padding: 13px 34px; cursor: pointer; font-size: 16px; font-weight: 800; font-family: inherit; box-shadow: 0 4px 14px rgba(29,78,216,.3); }
+    .btn-submit:hover { filter: brightness(1.05); }
+    .note { font-size: 12px; color: var(--muted); margin-top: 14px; line-height: 1.5; }
+    #thanks { display: none; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; border-radius: 12px; padding: 22px; text-align: center; font-size: 16px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="inner">
+    <div class="logo">🎓</div>
+    <div><h1>קרן עתיד — מלגת הצטיינות לתואר ראשון</h1><p>טופס בקשה מקוון · שנת הלימודים תשפ״ז</p></div>
+  </div></div>
+  <div class="steps"><div class="inner"><span><b>1.</b> פרטים אישיים</span><span><b>2.</b> פרטי לימודים</span><span><b>3.</b> מסמכים</span><span><b>4.</b> שליחה</span></div></div>
+
+  <main>
+    <form id="appform" onsubmit="return false">
+
+      <div class="card">
+        <h2>פרטים אישיים</h2>
+        <div class="pad"><div class="grid">
+          <div><label class="fl">שם פרטי (בעברית): <span class="req">*</span></label><input type="text" name="first_name"></div>
+          <div><label class="fl">שם משפחה (בעברית): <span class="req">*</span></label><input type="text" name="last_name"></div>
+          <div><label class="fl">תעודת זהות: <span class="req">*</span></label><input type="text" name="id_number"></div>
+          <div><label class="fl">טלפון נייד: <span class="req">*</span></label><input type="tel" name="mobile"></div>
+          <div><label class="fl">כתובת אימייל: <span class="req">*</span></label><input type="email" name="email"></div>
+          <div><label class="fl">מין:</label>
+            <select name="gender"><option value="">בחר/י</option><option>זכר</option><option>נקבה</option><option>אחר</option></select>
+          </div>
+          <div class="full"><label class="fl">מצב משפחתי:</label>
+            <div class="radios">
+              <label><input type="radio" name="marital" value="רווק/ה">רווק/ה</label>
+              <label><input type="radio" name="marital" value="נשוי/אה">נשוי/אה</label>
+              <label><input type="radio" name="marital" value="גרוש/ה">גרוש/ה</label>
+              <label><input type="radio" name="marital" value="אלמן/ה">אלמן/ה</label>
+            </div>
+          </div>
+          <div><label class="fl">עיר מגורים:</label><input type="text" name="city"></div>
+          <div><label class="fl">מהי ארץ הלידה שלך?:</label><input type="text" name="birth_country"></div>
+        </div></div>
+      </div>
+
+      <div class="card">
+        <h2>פרטי לימודים</h2>
+        <div class="pad"><div class="grid">
+          <div><label class="fl">מוסד לימודים: <span class="req">*</span></label>
+            <select name="institution"><option value="">בחר/י מוסד</option><option>האוניברסיטה העברית בירושלים</option><option>אוניברסיטת תל אביב</option><option>הטכניון</option><option>אוניברסיטת בן גוריון</option><option>אוניברסיטת בר אילן</option><option>אוניברסיטת חיפה</option></select>
+          </div>
+          <div><label class="fl">תואר:</label>
+            <select name="degree"><option value="">בחר/י</option><option>תואר ראשון</option><option>תואר שני</option><option>תואר שלישי</option></select>
+          </div>
+          <div><label class="fl">תחום לימודים:</label><input type="text" name="field"></div>
+          <div><label class="fl">סטטוס בלימודים:</label>
+            <select name="study_status"><option value="">בחר/י</option><option>אני סטודנט/ית כרגע</option><option>מתחיל/ה השנה</option><option>בין שנים</option></select>
+          </div>
+          <div><label class="fl">שנת לימודים:</label>
+            <select name="study_year"><option value="">בחר/י</option><option>שנה א</option><option>שנה ב</option><option>שנה ג</option><option>שנה ד</option></select>
+          </div>
+          <div><label class="fl">ממוצע ציונים מהשנה הקודמת:</label><input type="text" name="gpa"></div>
+        </div></div>
+      </div>
+
+      <div class="card">
+        <h2>אחים ואחיות</h2>
+        <div class="pad">
+          <p class="fhint" style="margin-top:0">הוסף/י את האחים והאחיות במשק הבית.</p>
+          <div id="siblings">
+            <div class="sib">
+              <div><label class="fl">שם אח/אחות:</label><input type="text" name="sibling_name"></div>
+              <div><label class="fl">שנת לידה:</label><input type="text" name="sibling_year"></div>
+              <button type="button" class="btn-del" onclick="this.closest('.sib').remove()">מחק</button>
+            </div>
+          </div>
+          <button type="button" class="btn-add" onclick="addSibling()">+ הוסף אח/אחות</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>העלאת מסמכים</h2>
+        <div class="pad">
+          <div class="filerow"><div><div class="fname">צילום תעודת זהות + ספח <span class="req">*</span></div><div class="fhint">PDF או תמונה</div></div><input type="file" name="doc_id"></div>
+          <div class="filerow"><div><div class="fname">אישור לימודים <span class="req">*</span></div><div class="fhint">אישור רשמי מהמוסד</div></div><input type="file" name="doc_enrollment"></div>
+          <div class="filerow"><div><div class="fname">גיליון ציונים</div><div class="fhint">מהשנה האקדמית האחרונה</div></div><input type="file" name="doc_grades"></div>
+          <div class="filerow"><div><div class="fname">מכתב אישי / מוטיבציה <span class="req">*</span></div><div class="fhint">עד עמוד אחד</div></div><input type="file" name="doc_letter"></div>
+          <div class="filerow"><div><div class="fname">קורות חיים</div><div class="fhint">אופציונלי</div></div><input type="file" name="doc_cv"></div>
+        </div>
+      </div>
+
+      <div class="submitbar">
+        <button class="btn-submit" onclick="submitForm()">שליחת הבקשה</button>
+        <span class="fhint">בלחיצה את/ה מאשר/ת את תקנון הקרן.</span>
+      </div>
+      <p class="note">⚠️ זהו אתר דמה לבדיקת התוסף בלבד — אין שליחה אמיתית ואין שמירת נתונים בשרת. השתמש/י בנתוני דמה לצילומי מסך.</p>
+      <div id="thanks">✓ הבקשה התקבלה! (דמו — לא נשלח דבר)</div>
+    </form>
+  </main>
+
+  <script>
+    let sibN = 1;
+    function addSibling() {
+      sibN++;
+      const wrap = document.getElementById('siblings');
+      const div = document.createElement('div');
+      div.className = 'sib';
+      div.innerHTML =
+        '<div><label class="fl">שם אח/אחות:</label><input type="text" name="sibling_name_' + sibN + '"></div>' +
+        '<div><label class="fl">שנת לידה:</label><input type="text" name="sibling_year_' + sibN + '"></div>' +
+        '<button type="button" class="btn-del" onclick="this.closest(\'.sib\').remove()">מחק</button>';
+      wrap.appendChild(div);
+    }
+    function submitForm() {
+      document.getElementById('appform').style.display = 'none';
+      document.getElementById('thanks').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
